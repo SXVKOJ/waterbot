@@ -1,0 +1,10 @@
+aiogram==3.4.1
+python-dotenv
+opencv-python
+rembg
+Pillow
+aiofiles
+aiohttp
+numpy
+imageio
+requests
